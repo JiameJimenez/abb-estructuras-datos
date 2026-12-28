@@ -1,0 +1,21 @@
+# Compilados
+*.class
+bin/
+out/
+target/
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+nbproject/
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Entrega final (se genera aparte)
+*.zip
